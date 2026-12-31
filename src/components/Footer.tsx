@@ -29,8 +29,8 @@ export function Footer() {
           <h3 className="mb-4 font-display text-lg font-bold text-[#f0bd61]">{t('contact')}</h3>
           <ul className="space-y-3">
             <li className="flex items-center gap-3"><Phone className="h-4 w-4 text-[#f0bd61]" aria-hidden="true" /><span>{brand.phone}</span></li>
-            <li className="flex items-center gap-3"><Mail className="h-4 w-4 text-[#f0bd61]" aria-hidden="true" /><span>{brand.email}</span></li>
-            <li className="flex items-start gap-3"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#f0bd61]" aria-hidden="true" /><span>{brand.address}</span></li>
+            <li className="flex items-center gap-3"><Mail className="h-4 w-4 text-[#f0bd61]" aria-hidden="true" /><span>{brand.footerEmail}</span></li>
+            <li className="flex items-start gap-3"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#f0bd61]" aria-hidden="true" /><span>{brand.footerAddress}</span></li>
           </ul>
         </div>
         <div>

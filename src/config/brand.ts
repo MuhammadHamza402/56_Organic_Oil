@@ -8,6 +8,8 @@ export const brand = {
   whatsapp: '923042077836', // digits only for wa.me
   email: 'hello@example.com', // placeholder
   address: '123 Sample Street, Your City, Pakistan', // placeholder
+  footerEmail: 'muhammadhamza2077836@gmail.com',
+  footerAddress: 'Korangi Industrial Area, Karachi, Pakistan',
   hours: 'Mon – Sat, 9am – 6pm',
   social: { facebook: '#', instagram: '#', youtube: '#' },
 }
