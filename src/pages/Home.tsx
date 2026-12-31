@@ -5,12 +5,18 @@ import { ProductCard } from '../components/ProductCard'
 import { SectionHeading } from '../components/SectionHeading'
 import { TrustStrip } from '../components/TrustStrip'
 import { brand } from '../config/brand'
-import { storyTranslations } from '../config/translations'
 import { useLanguage } from '../context/LanguageProvider'
-import { products, testimonials } from '../data/products'
+import { products } from '../data/products'
+
+const brandPosts = [
+  { image: '/56-organic-oil-pure-hair-care.png', title: 'Pure & Natural Hair Oil', text: 'Strong • Healthy • Shiny Hair' },
+  { title: '56 Organic Oil', text: 'Pure care for healthy hair', tone: 'bg-[linear-gradient(145deg,#123b2b,#285d43)]' },
+  { title: '100% Organic', text: 'Cold-pressed in small batches', tone: 'bg-[linear-gradient(145deg,#c88b2b,#efd29a)]' },
+  { title: 'Healthy Hair Starts Naturally', text: 'Nourishes scalp • Adds shine • Supports growth', tone: 'bg-[linear-gradient(145deg,#315d45,#8fb8a0)]' },
+]
 
 export default function Home() {
-  const { language, t } = useLanguage()
+  const { t } = useLanguage()
   const { hash } = useLocation()
   const [sent, setSent] = useState(false)
 
@@ -60,12 +66,16 @@ export default function Home() {
       <section id="stories" className="container-page py-12">
         <SectionHeading eyebrow={t('storiesEyebrow')} title={t('storiesTitle')} text={t('storiesText')} />
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {testimonials.map((t) => (
-            <figure key={`${t.name}-${t.city}`} className="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-forest-100">
-              <div className="text-sm tracking-widest text-gold-500">{'★'.repeat(t.rating)}{'☆'.repeat(5 - t.rating)}</div>
-              <blockquote className="mt-3 text-sm leading-6 text-gray-700">“{storyTranslations[language][t.name] ?? t.text}”</blockquote>
-              <figcaption className="mt-4 text-sm font-semibold text-forest-800">{t.name}</figcaption>
-            </figure>
+          {brandPosts.map((post) => (
+            post.image ? (
+              <img key={post.title} src={post.image} alt={post.title} className="h-full min-h-[280px] w-full rounded-2xl object-cover shadow-sm ring-1 ring-forest-100" />
+            ) : (
+              <article key={post.title} className={`flex min-h-[280px] flex-col items-center justify-center rounded-2xl p-6 text-center text-white shadow-sm ring-1 ring-forest-100 ${post.tone}`}>
+                <img src="/56_Organic_Oil_transparent.png" alt="" className="h-20 w-20 object-contain" aria-hidden="true" />
+                <h3 className="mt-3 font-display text-2xl font-bold">{post.title}</h3>
+                <p className="mt-2 text-sm leading-6">{post.text}</p>
+              </article>
+            )
           ))}
         </div>
       </section>

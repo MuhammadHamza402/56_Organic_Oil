@@ -4,8 +4,8 @@ export const uiTranslations: Record<Language, Record<string, string>> = {
   en: {
     home: 'Home', products: 'Products', why: 'Why Organic', stories: 'Stories', contact: 'Contact',
     announcement: 'Free delivery on orders above Rs. 3,000 • Cash on delivery available', deliveryPakistan: 'Delivery All Pakistan',
-    coldPressed: 'Cold-pressed • Chemical-free', heroTitle: 'Natural Hair Oils', heroAccent: 'Straight from Nature',
-    heroText: 'Coconut, almond and black seed oils pressed slowly in small batches for natural hair care.',
+    coldPressed: 'Cold-pressed • Chemical-free', heroTitle: 'Natural Hair Oil', heroAccent: 'Straight from Nature',
+    heroText: 'Pure hair oil pressed slowly in small batches for natural hair care.',
     shopHair: 'SHOP HAIR OILS', whyOrganic: 'WHY ORGANIC?', natural: '100% Natural', noPreservatives: 'No Preservatives', freeDelivery: 'Free Delivery over Rs. 5,000',
     trustNatural: '100% Natural', trustNaturalText: 'Pure, no additives', cod: 'Cash on Delivery', codText: 'Easy and safe', fastDelivery: 'Fast Delivery', fastDeliveryText: 'All over Pakistan', labChecked: 'Lab Checked', labCheckedText: 'Every batch tested',
     collection: 'Hair oil collection', collectionTitle: 'Four Natural Hair Care Products', collectionText: 'Simple, natural oils for scalp massage, hair nourishment and daily care.',
@@ -38,10 +38,10 @@ export const uiTranslations: Record<Language, Record<string, string>> = {
 export const productTranslations: Record<Language, Record<string, { name: string; short: string }>> = {
   en: {},
   ur: {
-    'extra-virgin-coconut-oil': { name: 'ایکسٹرا ورجن ناریل کا تیل', short: 'قدرتی بالوں اور اسکیل کیئر کے لیے نرم ناریل کا تیل۔' },
-    'sweet-almond-oil': { name: 'میٹھا بادام کا تیل', short: 'بالوں اور روزانہ کیئر کے لیے ہلکا، نرم تیل۔' },
-    'cold-pressed-black-seed-hair-oil': { name: 'کولڈ پریسڈ کلونجی ہیئر آئل', short: 'اسکیل ماساج کے لیے روایتی کلونجی کا تیل۔' },
-    'wellness-duo-gift-set': { name: 'اسکن اینڈ ہیئر ڈیو سیٹ', short: 'بادام اور ناریل کا تیل، gift-ready سیٹ۔' },
+    'extra-virgin-coconut-oil': { name: '56 Organic Oil', short: 'قدرتی بالوں اور اسکیل کیئر کے لیے نرم ہیر آئل۔' },
+    'sweet-almond-oil': { name: '56 Organic Oil', short: 'بالوں اور روزانہ کیئر کے لیے ہلکا، نرم تیل۔' },
+    'cold-pressed-black-seed-hair-oil': { name: '56 Organic Oil', short: 'اسکیل ماساج کے لیے روایتی pure ہیر آئل۔' },
+    'wellness-duo-gift-set': { name: '56 Organic Oil', short: 'gift-ready سیٹ میں pure ہیر آئل۔' },
   },
 }
 
