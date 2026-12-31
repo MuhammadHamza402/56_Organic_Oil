@@ -11,8 +11,8 @@ export function Footer() {
     <footer className="bg-[#0d3022] text-[13px] text-forest-100">
       <div className="container-page grid gap-8 py-10 sm:grid-cols-2 lg:grid-cols-[1.2fr_.8fr_1fr_1fr]">
         <div>
-          <Link to="/" aria-label="56 Organic Oil home" className="inline-flex rounded-2xl bg-[#f8f5ed] px-4 py-2">
-            <img src="/56_Organic_Oil.png" alt="56 Organic Oil" className="h-[86px] w-auto object-contain" />
+          <Link to="/" aria-label="56 Organic Oil home" className="inline-flex">
+            <img src="/56_Organic_Oil_transparent.png" alt="56 Organic Oil" className="h-[86px] w-auto object-contain" />
           </Link>
           <p className="mt-4 max-w-xs leading-6 text-forest-100/80">{brand.tagline} Natural hair oils, pressed in small batches.</p>
         </div>

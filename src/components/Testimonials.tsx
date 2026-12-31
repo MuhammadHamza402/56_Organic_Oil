@@ -12,7 +12,7 @@ export function Testimonials() {
             <figure key={t.name} className="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-forest-100">
               <Rating value={t.rating} />
               <blockquote className="mt-3 text-sm text-gray-700">“{t.text}”</blockquote>
-              <figcaption className="mt-4 text-sm font-semibold text-forest-800">{t.name} <span className="font-normal text-gray-500">· {t.city}</span></figcaption>
+              <figcaption className="mt-4 text-sm font-semibold text-forest-800">{t.name}</figcaption>
             </figure>
           ))}
         </div>

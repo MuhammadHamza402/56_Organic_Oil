@@ -16,7 +16,7 @@ export function Header() {
   const { language, setLanguage, t } = useLanguage()
   const { hash, pathname } = useLocation()
   const activeHash = pathname === '/contact' ? '#contact' : hash || '#home'
-  const linkClass = 'border-b-2 border-transparent py-1 text-sm font-medium text-gray-600 transition-colors hover:border-[#c88b2b] hover:text-[#123b2b]'
+  const linkClass = 'relative py-1 text-sm font-medium text-gray-600 transition-colors hover:text-[#123b2b] after:absolute after:bottom-0 after:left-0 after:h-0.5 after:bg-[#c88b2b] after:transition-all'
 
   return (
     <header className="sticky top-0 z-40 bg-white shadow-sm">
@@ -39,11 +39,11 @@ export function Header() {
       </div>
       <div className="container-page flex h-[74px] items-center justify-between gap-4">
         <Link to="/" aria-label="56 Organic Oil home" className="flex items-center">
-          <img src="/56_Organic_Oil.png" alt="56 Organic Oil" className="h-[74px] w-auto object-contain" />
+          <img src="/56_Organic_Oil_transparent.png" alt="56 Organic Oil" className="h-[74px] w-auto object-contain" />
         </Link>
         <nav className="hidden items-center gap-8 md:flex" aria-label="Main">
           {links.map((l) => (
-            <Link key={l.to} to={l.to} className={`${linkClass} relative after:absolute after:bottom-0 after:left-0 after:h-0.5 after:bg-[#c88b2b] after:transition-all ${activeHash === l.to.slice(1) ? 'border-[#c88b2b] text-[#123b2b] after:w-full' : 'after:w-0 hover:after:w-full'}`}>{t(l.key)}</Link>
+            <Link key={l.to} to={l.to} className={`${linkClass} ${activeHash === l.to.slice(1) ? 'text-[#123b2b] after:w-full' : 'after:w-0 hover:after:w-full'}`}>{t(l.key)}</Link>
           ))}
         </nav>
         <div className="flex items-center gap-2">
@@ -61,7 +61,7 @@ export function Header() {
       {open && (
         <nav className="container-page flex flex-col gap-3 border-t border-forest-100 pb-4 pt-3 md:hidden" aria-label="Mobile">
           {links.map((l) => (
-            <Link key={l.to} to={l.to} className={`${linkClass} ${activeHash === l.to.slice(1) ? 'border-[#c88b2b] text-[#123b2b]' : ''}`} onClick={() => setOpen(false)}>{t(l.key)}</Link>
+            <Link key={l.to} to={l.to} className={`${linkClass} ${activeHash === l.to.slice(1) ? 'text-[#123b2b] after:w-full' : 'after:w-0 hover:after:w-full'}`} onClick={() => setOpen(false)}>{t(l.key)}</Link>
           ))}
           <div className="flex rounded-full border border-forest-100 p-1 sm:hidden" aria-label="Language">
             <button type="button" onClick={() => setLanguage('en')} className={`rounded-full px-4 py-2 text-sm font-semibold ${language === 'en' ? 'bg-[#c88b2b] text-white' : 'text-[#123b2b]'}`}>English</button>

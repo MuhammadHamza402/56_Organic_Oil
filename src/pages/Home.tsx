@@ -64,7 +64,7 @@ export default function Home() {
             <figure key={`${t.name}-${t.city}`} className="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-forest-100">
               <div className="text-sm tracking-widest text-gold-500">{'★'.repeat(t.rating)}{'☆'.repeat(5 - t.rating)}</div>
               <blockquote className="mt-3 text-sm leading-6 text-gray-700">“{storyTranslations[language][t.name] ?? t.text}”</blockquote>
-              <figcaption className="mt-4 text-sm font-semibold text-forest-800">{t.name} <span className="font-normal text-gray-500">· {t.city}</span></figcaption>
+              <figcaption className="mt-4 text-sm font-semibold text-forest-800">{t.name}</figcaption>
             </figure>
           ))}
         </div>

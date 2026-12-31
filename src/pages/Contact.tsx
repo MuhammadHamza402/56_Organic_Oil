@@ -36,11 +36,11 @@ export default function Contact() {
           </aside>
           <form onSubmit={onSubmit} className="rounded-[2rem] bg-white p-8 shadow-[0_18px_45px_rgba(18,59,43,.10)] ring-1 ring-forest-100">
             <div className="grid gap-4 sm:grid-cols-2">
-              <label className="text-sm font-medium">{t('name')}<input required name="name" className="input mt-1" autoComplete="name" /></label>
-              <label className="text-sm font-medium">{t('phone')}<input name="phone" type="tel" className="input mt-1" autoComplete="tel" /></label>
+              <label className="text-sm font-medium">{t('name')}<input required name="name" placeholder={t('name')} className="input mt-1" autoComplete="name" /></label>
+              <label className="text-sm font-medium">{t('phone')}<input name="phone" type="tel" placeholder={t('phone')} className="input mt-1" autoComplete="tel" /></label>
             </div>
-            <label className="mt-4 block text-sm font-medium">{t('email')}<input required type="email" name="email" className="input mt-1" autoComplete="email" /></label>
-            <label className="mt-4 block text-sm font-medium">{t('message')}<textarea required name="message" rows={5} className="input mt-1" /></label>
+            <label className="mt-4 block text-sm font-medium">{t('email')}<input required type="email" name="email" placeholder={t('email')} className="input mt-1" autoComplete="email" /></label>
+            <label className="mt-4 block text-sm font-medium">{t('message')}<textarea required name="message" rows={5} placeholder={t('message')} className="input mt-1" /></label>
             <button type="submit" className="mt-5 rounded-full bg-[#123b2b] px-6 py-3 font-bold text-white transition hover:-translate-y-1 hover:bg-[#285d43]">{t('send')}</button>
             {sent && <p role="status" className="mt-4 rounded-lg bg-forest-50 p-3 text-sm font-medium text-forest-800">{t('thankYou')}</p>}
           </form>
