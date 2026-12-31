@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import { useLanguage } from '../context/LanguageProvider'
 
-// Hero banner.
+// Hero banner. Replace the gradient/bottles with a photo by setting a background-image if you like.
 export function Hero() {
   const { t } = useLanguage()
   return (
@@ -23,7 +23,11 @@ export function Hero() {
             <li>✔ {t('natural')}</li><li>✔ {t('noPreservatives')}</li><li>✔ {t('freeDelivery')}</li>
           </ul>
         </div>
-        <img src="/56-organic-oil-pure-hair-care.png" alt="56 Organic Oil Pure & Natural Hair Oil" className="mx-auto h-auto w-full max-w-md rounded-[34px] object-cover shadow-[0_30px_70px_rgba(11,36,36,.33)]" />
+        <div className="mx-auto flex h-[360px] w-full max-w-md items-end justify-center gap-3 rounded-[34px] bg-[radial-gradient(circle_at_50%_35%,#efd29a_0,#9db68d_42%,#315d45_78%,#123b2b)] px-8 pb-7 shadow-[0_30px_70px_rgba(11,36,36,.33)]" role="img" aria-label="Hair oil bottle visual">
+          <div className="relative h-[220px] w-[92px] rounded-[18px_18px_30px_30px] border-[8px] border-[#f5ead2] bg-[#d7a440] shadow-[0_22px_35px_rgba(0,0,0,.27)] before:absolute before:left-1/2 before:top-[45%] before:w-[72px] before:-translate-x-1/2 before:-translate-y-1/2 before:bg-[#faf6e9] before:px-2 before:py-[18px] before:text-center before:text-[9px] before:font-bold before:tracking-[.08em] before:text-forest-800 before:content-['HB_ORGANIC']" />
+          <div className="relative h-[250px] w-[92px] rounded-[18px_18px_30px_30px] border-[8px] border-[#f5ead2] bg-[#8fb8a0] shadow-[0_22px_35px_rgba(0,0,0,.27)] before:absolute before:left-1/2 before:top-[45%] before:w-[72px] before:-translate-x-1/2 before:-translate-y-1/2 before:bg-[#faf6e9] before:px-2 before:py-[18px] before:text-center before:text-[9px] before:font-bold before:tracking-[.08em] before:text-forest-800 before:content-['HB_ORGANIC']" />
+          <div className="relative h-[190px] w-[92px] rounded-[18px_18px_30px_30px] border-[8px] border-[#f5ead2] bg-[#3b2a1a] shadow-[0_22px_35px_rgba(0,0,0,.27)] before:absolute before:left-1/2 before:top-[45%] before:w-[72px] before:-translate-x-1/2 before:-translate-y-1/2 before:bg-[#faf6e9] before:px-2 before:py-[18px] before:text-center before:text-[9px] before:font-bold before:tracking-[.08em] before:text-forest-800 before:content-['HB_ORGANIC']" />
+        </div>
       </div>
     </section>
   )
