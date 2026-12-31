@@ -24,7 +24,7 @@ export function Hero() {
           </ul>
         </div>
         <div className="mx-auto flex h-[420px] w-full max-w-md items-center justify-center overflow-hidden rounded-[34px] shadow-[0_30px_70px_rgba(11,36,36,.33)]">
-          <img src="/56-organic-oil-pure-hair-care.png" alt="56 Organic Oil pure hair care post" className="h-full w-full object-cover" />
+          <img src="/56-organic-oil-pure-care-healthy-hair.png" alt="56 Organic Oil pure care for healthy hair post" className="h-full w-full object-cover" />
         </div>
       </div>
     </section>
