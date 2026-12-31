@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest-50: #f8f5ed;
+  --color-forest-100: #e3ebd8;
+  --color-forest-600: #2b6247;
+  --color-forest-700: #285d43;
+  --color-forest-800: #123b2b;
+  --color-forest-900: #0d3022;
+  --color-gold-400: #f0bd61;
+  --color-gold-500: #c88b2b;
+  --color-gold-600: #b7771c;
+  --color-cream: #f8f5ed;
+  --font-display: "Georgia", "Times New Roman", serif;
+}
+
+body {
+  background: var(--color-cream);
+  color: #2b2b24;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+html {
+  scroll-padding-top: 110px;
+}
+
+@media (max-width: 640px) {
+  html {
+    scroll-padding-top: 140px;
+  }
+}
+
+h1, h2, h3 { font-family: var(--font-display); }
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-semibold tracking-wide transition-colors cursor-pointer;
+  }
+  .btn-gold { @apply bg-gold-500 text-white hover:bg-gold-600; }
+  .btn-green { @apply bg-forest-800 text-white hover:bg-forest-900; }
+  .btn-outline { @apply border border-forest-800 text-forest-800 hover:bg-forest-800 hover:text-white; }
+  .container-page { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
+  .input { @apply w-full rounded-lg border border-forest-100 bg-white px-4 py-3 text-sm outline-none focus:border-forest-600 focus:ring-2 focus:ring-forest-100; }
+}
