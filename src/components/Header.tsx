@@ -39,7 +39,7 @@ export function Header() {
       </div>
       <div className="container-page flex h-[74px] items-center justify-between gap-4">
         <Link to="/" aria-label="56 Organic Oil home" className="flex items-center">
-          <img src="/56_Organic_Oil_transparent.png" alt="56 Organic Oil" className="h-[74px] w-auto object-contain" />
+          <img src="/Organic_Final.png" alt="56 Organic Oil" className="h-[74px] w-auto object-contain" />
         </Link>
         <nav className="hidden items-center gap-8 md:flex" aria-label="Main">
           {links.map((l) => (
