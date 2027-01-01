@@ -1,10 +1,9 @@
 import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { ProductCard } from '../components/ProductCard'
 import { ProductImage } from '../components/ProductImage'
 import { Rating } from '../components/Rating'
 import { useCart } from '../context/useCart'
-import { getProduct, products } from '../data/products'
+import { getProduct } from '../data/products'
 import { discountPercent, formatPrice } from '../lib/format'
 import NotFound from './NotFound'
 
@@ -20,7 +19,6 @@ export default function ProductPage() {
 
   const variant = product.variants.find((v) => v.size === size) ?? product.variants[0]
   const off = discountPercent(variant.price, variant.compareAt)
-  const related = products.filter((p) => p.slug !== product.slug && p.category === product.category).slice(0, 4)
 
   const onAdd = () => {
     add(product.slug, variant.size, qty)
@@ -75,16 +73,6 @@ export default function ProductPage() {
         </div>
       </div>
 
-      {related.length > 0 && (
-        <section className="mt-10">
-          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#c88b2b]">More natural care</p>
-          <h2 className="mt-2 font-display text-4xl font-bold text-[#123b2b]">You may also like</h2>
-          <div className="mt-3 h-1 w-16 rounded-full bg-[#c88b2b]" aria-hidden="true" />
-          <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {related.map((p) => <ProductCard key={p.slug} product={p} />)}
-          </div>
-        </section>
-      )}
     </div>
   )
 }

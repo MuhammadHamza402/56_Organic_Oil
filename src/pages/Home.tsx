@@ -13,6 +13,7 @@ export default function Home() {
   const { language, t } = useLanguage()
   const { hash } = useLocation()
   const [sent, setSent] = useState(false)
+  const featuredProduct = products[0]
 
   useEffect(() => {
     if (!hash) return
@@ -33,8 +34,15 @@ export default function Home() {
 
       <section id="products" className="container-page py-12">
         <SectionHeading eyebrow={t('collection')} title={t('collectionTitle')} text={t('collectionText')} />
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {products.map((p) => <ProductCard key={p.slug} product={p} />)}
+        <div className="flex justify-center">
+          {featuredProduct && (
+            <div className="w-full max-w-[880px]">
+              <ProductCard key={featuredProduct.slug} product={featuredProduct} featured />
+            </div>
+          )}
+          {/* Remaining cards stay in the products array but are intentionally commented out:
+              products.slice(1).map((p) => <ProductCard key={p.slug} product={p} />)
+          */}
         </div>
       </section>
 

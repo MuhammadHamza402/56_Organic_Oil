@@ -23,7 +23,8 @@ export function CartProvider({ children }: { children: ReactNode }) {
   const value = useMemo(() => {
     const same = (l: CartLine, slug: string, size: string) => l.slug === slug && l.size === size
     const total = lines.reduce((sum, l) => {
-      const price = getProduct(l.slug)?.variants.find((v) => v.size === l.size)?.price ?? 0
+      const product = getProduct(l.slug)
+      const price = product?.variants.find((v) => v.size === l.size)?.price ?? (product?.cardVariant?.size === l.size ? product.cardVariant.price : 0)
       return sum + price * l.qty
     }, 0)
     return {

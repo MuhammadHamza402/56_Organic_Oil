@@ -28,7 +28,7 @@ export default function CartPage() {
         <ul className="space-y-4">
           {lines.map((l) => {
             const p = getProduct(l.slug)
-            const v = p?.variants.find((x) => x.size === l.size)
+            const v = p?.variants.find((x) => x.size === l.size) ?? (p?.cardVariant?.size === l.size ? p.cardVariant : undefined)
             if (!p || !v) return null
             return (
               <li key={l.slug + l.size} className="flex gap-4 rounded-2xl bg-white p-4 ring-1 ring-forest-100">

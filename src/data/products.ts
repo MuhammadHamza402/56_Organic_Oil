@@ -12,6 +12,7 @@ export interface Product {
   description: string
   benefits: string[]
   variants: Variant[]
+  cardVariant?: Variant
   color: string // placeholder bottle colour
   image?: string
   featured?: boolean
@@ -31,7 +32,8 @@ export const products: Product[] = [
     short: 'Silky coconut oil for natural hair and scalp care.',
     description: 'Cold-extracted from fresh coconut kernels. Naturally fragrant and free of bleaching or deodorising.',
     benefits: ['Nourishes dry hair', 'Supports scalp care', 'Unrefined and fragrant'],
-    variants: [{ size: '250 ml', price: 1100 }, { size: '500 ml', price: 2000, compareAt: 2300 }, { size: '1 L', price: 3800 }],
+    variants: [{ size: '150 ml', price: 1499 }, { size: '200 ml', price: 1999 }],
+    cardVariant: { size: '150 ml', price: 1499 },
     color: '#8fb8a0', featured: true, bestSeller: true, rating: 4.9, reviews: 268,
   },
   {
@@ -39,7 +41,8 @@ export const products: Product[] = [
     short: 'Light, gentle oil for hair and daily self-care.',
     description: 'Cold-pressed from sweet almonds. Absorbs quickly and leaves skin soft without a greasy feel.',
     benefits: ['Rich in vitamin E', 'Light, non-greasy', 'Gentle for sensitive skin'],
-    variants: [{ size: '100 ml', price: 1300 }, { size: '250 ml', price: 2900, compareAt: 3200 }],
+    variants: [{ size: '150 ml', price: 1799 }, { size: '200 ml', price: 2299 }],
+    cardVariant: { size: '150 ml', price: 1499 },
     color: '#e6c58f', featured: true, bestSeller: true, rating: 4.8, reviews: 189,
   },
   {
@@ -47,7 +50,8 @@ export const products: Product[] = [
     short: 'Traditional black seed oil for scalp massage.',
     description: 'Cold-pressed from carefully cleaned black seeds. A traditional favourite for nourishing scalp massage and daily hair routines.',
     benefits: ['Traditional hair care oil', 'Suitable for scalp massage', 'No additives or preservatives'],
-    variants: [{ size: '100 ml', price: 1500 }, { size: '250 ml', price: 3300 }],
+    variants: [{ size: '150 ml', price: 1999 }, { size: '200 ml', price: 2499 }],
+    cardVariant: { size: '150 ml', price: 1499 },
     color: '#3b2a1a', featured: true, bestSeller: true, rating: 4.9, reviews: 241,
   },
   {
@@ -55,7 +59,8 @@ export const products: Product[] = [
     short: 'Almond and coconut oils in a gift-ready set.',
     description: 'A pair of 100 ml bottles for skin and hair, packed in a neat box.',
     benefits: ['2 x 100 ml bottles', 'Travel friendly', 'Gift-ready box'],
-    variants: [{ size: 'Set of 2', price: 2200, compareAt: 2600 }],
+    variants: [{ size: '2 x 100 ml', price: 2199 }, { size: '2 x 150 ml', price: 3199 }, { size: '2 x 200 ml', price: 4199 }],
+    cardVariant: { size: '150 ml', price: 1499 },
     color: '#b97a7a', rating: 4.8, reviews: 61,
   },
 ]
